@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.36217.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ForeignSubContractor", "ForeignSubContractor\ForeignSubContractor.csproj", "{BC8D6BE0-6C43-4286-B30E-6D4195A1706F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC8D6BE0-6C43-4286-B30E-6D4195A1706F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC8D6BE0-6C43-4286-B30E-6D4195A1706F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC8D6BE0-6C43-4286-B30E-6D4195A1706F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC8D6BE0-6C43-4286-B30E-6D4195A1706F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F9EA4D09-DDDA-42EF-8ACE-3C90DE82D84D}
+	EndGlobalSection
+EndGlobal
